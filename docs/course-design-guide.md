@@ -172,6 +172,41 @@ authentic evidence, a way to check understanding and the ability to recover or
 explore independently.
 
 
+### Antipattern: a configuration dashboard instead of a worked example
+
+**Never require learners to configure a visualisation to reconstruct a
+predetermined worked example. Present the authored example directly.**
+Introduce configuration controls only when independently exploring the
+parameters is itself a learning objective or provides a necessary capability
+that cannot be delivered more simply.
+
+- If instructions prescribe a sequence of selector values, object selections
+  and reveal actions, the author has already chosen the example. Render the
+  relevant cases and their relationships directly, preferably side by side
+  when comparing them. Ask the learner to reason about the subject, not to
+  translate written instructions into an application state.
+- Do not make learners manage separate model and executable-program settings
+  merely to see the same example. Make a fixed model's identity explicit;
+  editable experiments should use the actual source and local evidence.
+- A small number of meaningful comparisons or a direct source edit can
+  preserve the capability without a dashboard. Retain open-ended exploration
+  when it teaches something specific; explain the learning question and
+  justify each parameter, keep control and effect together, and make the
+  selected state and its scope unmistakable.
+- Apply this rule to optional investigations as well as required material.
+  Moving a configuration dashboard to another page or disclosure does not
+  make it educationally justified. Review the destination's own learning
+  purpose and simplify its predetermined cases too; preserve useful advanced
+  experiments and tools in the place where they become meaningful.
+
+**Example — grouping memory accesses.** If the instruction says to select a
+matrix shape, block coordinates and a lane count, then select particular
+lanes and reveal the writes to compare address groups, show that exact
+read/write comparison directly. Show a second fixed edge case if it teaches
+a different relationship. An independently chosen alignment or stride is
+worth a control only when exploring alternative values is the learning
+question.
+
 ## Clear wording
 
 Follow instructions and learner-facing content sentence by sentence as a
