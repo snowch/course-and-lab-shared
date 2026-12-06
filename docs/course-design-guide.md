@@ -254,6 +254,19 @@ domain.
   excerpt with its necessary context, or place the explanation beside the
   actual editable source; avoid duplicating the whole program merely to
   explain a few lines.
+- **Introduce unfamiliar commands, instructions, directives and API names
+  by name and purpose.** At their first meaningful use, give the established
+  full name or expansion where one exists, and explain in plain language
+  what the operation does. Explain the relevant arguments or operands in
+  the example; a name on its own is not an explanation. Do not invent an
+  expansion for a name that has none. For example, RISC-V `addi` means
+  *add immediate*: it adds a constant encoded in the instruction to a
+  register value and writes the sum to the destination register. In
+  `addi t0, x0, 3`, it adds 3 to zero and stores 3 in t0.
+  Do this before asking the learner to predict, execute or modify the
+  operation. Apply learner-readiness guidance: incidental constructs
+  required for a complete runnable example need not all be taught at once;
+  identify which ones matter now and defer the rest.
 - Keep the relevant code and its explanation visible together, including
   on narrow and short viewports. Placing an explanation immediately before
   a tall editor is not enough if the relevant lines are still off-screen.
