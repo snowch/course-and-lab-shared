@@ -57,6 +57,18 @@ configuration, scroll distance and backtracking, focus, and the proximity of
 the question, action and evidence. Fewer words or clicks alone do not establish
 a better learning experience.
 
+Treat optional content as part of the complexity budget. A disclosure is not a
+reason to keep a duplicate workflow, redundant summary or weak exercise. Ask
+whether the opened content teaches a distinct idea or provides a necessary
+capability; if not, remove or combine it. Prefer a single meaningful transfer
+question or small follow-up experiment over multiple checks that ask the
+learner to restate the same answer. Put interpretation beside the actual
+result; do not repeat the same output in a separate expected-result panel
+unless that independent reference serves a different purpose. Preserve
+authentic evidence, a way to check understanding and the ability to recover or
+explore independently.
+
+
 ## Clear wording
 
 Follow instructions and learner-facing content sentence by sentence as a
@@ -164,6 +176,15 @@ navigation, screen-reader names, visible focus, direct selection and text
 alternatives must preserve the intended learning path. Do not remove an
 accessibility-only control merely because it appears in a text extraction.
 
+Use shared component markup as well as its CSS: a component that assumes
+icon, content and affordance columns must receive that structure, not a plain
+text node that can fall into a narrow icon column. Scope typography to the
+intended element; for example, styling a step title as a block must not also
+turn bold words inside its sentence into separate lines. Check continuous
+reading, wrapping, alignment, spacing, content/column widths and focus, not
+just horizontal overflow.
+
+
 Recordings and supporting media should add a useful demonstration or
 explanation, not read the page aloud. Give clear titles, duration, captions
 and transcripts where applicable. Ensure they fit the lesson's prerequisite
@@ -189,6 +210,16 @@ For every finding record:
 | Preservation | Retained learning, optional capabilities and safeguards |
 | Verification | Reproduction, observed result, screenshot/test and any remaining limits |
 | Status | Proposed, implemented, verified, historical, candidate or untested |
+
+Before marking a visual review complete, inspect actual rendered screenshots
+of the full reading path and each relevant opened/closed disclosure,
+configuration, empty/current/stale result and recovery state. Include
+representative phone, tablet and desktop widths and themes. A screenshot of a
+collapsed page or a passing overflow/geometry assertion does not establish
+that the open contents, inline formatting or shared components look correct.
+Use deterministic assertions for known regressions and human visual inspection
+for hierarchy, readability and coherent layout; record the exact states
+inspected and any unverified variants.
 
 Run examples and suggested edits using their actual execution environment.
 Check comparison fields, source/case/result identity, keyboard/touch,
