@@ -1,0 +1,202 @@
+# Shared course and lab quality guide
+
+This is the common teaching, content and interaction standard for the courses
+and interactive labs. Apply it to new material and when reviewing existing
+pages. Each course should retain its own subject-specific curriculum,
+prerequisites, examples, technical contracts, accessibility requirements and
+verification evidence. The course guide may refine the shared rules, not
+duplicate or weaken them.
+
+## Teach as simply as possible
+
+**Teach each concept as simply as possible without sacrificing accuracy,
+learning outcomes or useful capabilities.** Spend the learner's effort on
+understanding the subject, not operating the application.
+
+- Start with the smallest meaningful example. Introduce concepts and vocabulary
+  in prerequisite order, before asking the learner to use them.
+- Make abstract relationships tangible with real values, appropriate worked
+  examples and visuals. Add complexity only where it teaches something new.
+- Keep an unbroken beginner path. Do not recommend jumping forward to a
+  challenge that requires untaught concepts. Keep the outline freely navigable
+  for experienced learners and make relevant advanced investigations optional.
+- Progress from worked examples to guided experiments to independent tasks.
+  Ask learners to predict, act/run, observe and explain. Do not reveal an
+  experiment's answer before soliciting a meaningful prediction.
+- Keep required explanations and actions visible. Reinforce the essential
+  concept at the end; do not reteach it with duplicate prose or diagrams.
+
+## Simplification audit
+
+A review must investigate simpler alternatives, not just polish existing
+components. Walk the entire rendered learner journey, including optional
+content, results, errors, stale states, and recovery.
+
+For each heading, sentence, diagram, statistic, label, control, screen and
+disclosure, ask:
+
+1. What unique learning or functional value does this element add?
+2. What would be lost if it were removed, combined, shortened or moved to
+   relevant optional detail?
+3. What simpler arrangement would deliver the same value without forcing
+   additional navigation, memory or configuration work?
+
+Classify each item as **keep, simplify, combine, make optional, or remove**.
+Avoid competing workflows for the same purpose; use one identifiable action
+or entry point where possible. Do not create a second workflow just to
+replace an awkward control. Preserve necessary concepts, limitations,
+accessibility, full editable examples, real evidence, learner control, useful
+optional exploration and data preservation/recovery. Do not expose operational
+implementation details as routine learning steps. A safeguard may need
+simpler presentation, not removal.
+
+Record a **preservation map**: original item; unique value; disposition;
+replacement/location of retained teaching or capability; evidence that the
+simpler path still works. Compare competing headings/actions, mandatory
+configuration, scroll distance and backtracking, focus, and the proximity of
+the question, action and evidence. Fewer words or clicks alone do not establish
+a better learning experience.
+
+## Clear wording
+
+Follow instructions and learner-facing content sentence by sentence as a
+learner, using the stated prerequisites. Include headings, labels, examples,
+diagram captions, notebook/export cells, feedback and error messages.
+
+- Make each sentence's purpose clear: context, explanation, learner action,
+  automatic behaviour, or result interpretation.
+- Distinguish what the page prepares automatically from what the learner must
+  do. Identify the actual control or editable location, the exact change,
+  when to run or act and what evidence to inspect.
+- Verify every requested action is possible. Never ask learners to edit
+  read-only setup. Name any disclosure that must first be opened.
+- Explain comparisons: identify the cases, what changes and stays fixed,
+  units and output fields, and the question the learner should answer.
+- Define necessary terms and API arguments before relying on them. Explain
+  only the helpers and implementation details relevant to the current task.
+- Match claims to the example. Distinguish actual observations, illustrative
+  models, assumptions, estimates and production claims; say which conclusions
+  need further measurement or evidence.
+- Remove repetition, filler and meaningless labels without losing context.
+- Flag vague references such as "this", "it" or "the result", as well as
+  missing details about what to decide, which results to compare or what to
+  check. Name the missing detail wherever the immediate context does not.
+- When words such as "matters", "helps" or "better" appear, ask: for what goal,
+  under what conditions, and how would it change the learner's choice?
+  If the condition is only hinted at, state it directly. Use the surrounding
+  text and add only the missing detail.
+
+## Concept diagrams
+
+Flag passages where the learner must build a mental picture from prose.
+Look for inputs feeding a process, dependent steps or branches, thresholds
+that change outcome classification, and transitions from an individual
+result to an aggregate.
+
+Name the question the learner could answer more easily by seeing the
+relationship. Use the prerequisites and context. If clearer words solve the
+problem, suggest a short edit instead of a diagram.
+
+For each recommended visual:
+
+1. Quote the passage and name the learning question.
+2. Specify the parts, relationships, connections and concrete example values,
+   units, thresholds or constraints.
+3. Specify where it belongs and which sentences it replaces.
+4. Keep essential assumptions and caveats visible, including whether the
+   picture is illustrative, calculated or based on observed data.
+
+Do not add an overview that nearby material already teaches effectively.
+When a visual object can be explored, prefer direct selection over a
+parallel menu. Use a stepper only if progression itself teaches the concept;
+keep the view and local feedback stable. Never represent a calculated model
+as a recorded execution trace.
+
+For connector diagrams check actual rendered strokes/heads, intended endpoints
+or shared junctions, label and object clearance, crossings and clipping in all
+relevant states. Where appropriate use deterministic geometry checks together
+with screenshot inspection (not just page-overflow metrics). Include text
+alternatives and accessible ways to explore meaningful relationships.
+
+## Interactive experiments
+
+- Provide complete, editable examples with realistic setup and result
+  handling. Match worked excerpts, prompts and evidence to current source and
+  selected case, or label them explicitly as fixed examples.
+- Keep question, relevant code, controls, prediction, Run/action and result
+  close together. Avoid making learners scroll back to change one parameter
+  after observing a result. Preserve the entire program and local code
+  scrolling/reveal where useful.
+- Give one primary execution action whose label matches the instructions.
+  Choosing a configuration or preparing code is not execution. Show what
+  changes, whether previous output is stale, and what the learner must do next.
+- Use named, small purpose-driven experiments rather than a required menu
+  of settings. Change one variable at a time where practical. Offer more
+  flexible settings only when the learner can benefit from exploring them.
+- Separate a run failure, a comparison against a reference result, and
+  feedback on the learner's reasoning. A successful intentional edit need
+  not match a starter reference. Do not infer correctness of execution
+  merely from a matching value, nor represent previous output as current.
+- Preserve code, predictions, case and completion state through navigation.
+  Make deliberate preparation/replacement reversible, warn about affected
+  work, and retain recovery/export when persistence fails or versions
+  conflict. Consolidate duplicate recovery entry points without dropping
+  review or confirmation safeguards.
+- If optional native/external execution or advanced tools are offered, explain
+  prerequisites, what is actually measured and what remains unverified.
+  Do not make them required to complete an otherwise self-contained lesson.
+
+## Layout and accessibility
+
+Use a consistent, calm reading order: location, learning question, worked
+example, experiment, evidence, short takeaway, optional resources,
+completion and next lesson. Let the subject guide the visual treatment.
+Use readable typography, clear hierarchy, useful whitespace, distinct focus
+and selected states; group related content instead of adding decorative
+cards or borders. Avoid persistent status and controls unrelated to the
+task. Use accurate, discoverable action labels and sensible touch targets.
+
+Make layouts responsive to available space rather than device names. Inspect
+phone, tablet and desktop widths (for web, 320, 390, 820 and 1440 CSS px are
+useful reference points), relevant themes, and reflow/zoom. No page-wide
+horizontal overflow; label any necessary local code/table scrolling. Keyboard
+navigation, screen-reader names, visible focus, direct selection and text
+alternatives must preserve the intended learning path. Do not remove an
+accessibility-only control merely because it appears in a text extraction.
+
+Recordings and supporting media should add a useful demonstration or
+explanation, not read the page aloud. Give clear titles, duration, captions
+and transcripts where applicable. Ensure they fit the lesson's prerequisite
+order; avoid making optional media necessary to complete a task.
+
+## Review and verification
+
+Review the actual built course as a learner, including course outline,
+preceding/current/following material, normal and optional tasks, current
+source, prediction, output, exports, feedback, error/recovery states and
+completion. Read earlier audits first; preserve historical pins and evidence
+rather than rerunning them indiscriminately. Recheck changed and genuinely
+missing paths.
+
+For every finding record:
+
+| Field | What to record |
+| --- | --- |
+| Scope | Route/lesson, reviewed revision or build, learner prerequisites |
+| Learning objective | What a learner should be able to explain or do |
+| Finding | Exact wording or UI state; missing premise/action/evidence; consequence |
+| Alternative | Proposed wording, diagram, interaction or simplification |
+| Preservation | Retained learning, optional capabilities and safeguards |
+| Verification | Reproduction, observed result, screenshot/test and any remaining limits |
+| Status | Proposed, implemented, verified, historical, candidate or untested |
+
+Run examples and suggested edits using their actual execution environment.
+Check comparison fields, source/case/result identity, keyboard/touch,
+focus/scroll, responsive geometry, and relevant save/restoration paths.
+Download/read exported notebooks where applicable. Do not claim physical
+hardware measurements, real-device touch, assistive-technology testing or
+independent learner validation without that evidence. Distinguish a passing
+functional test from demonstrated learning effectiveness.
+
+Keep one canonical generic standard in this repository. A course's own
+review instructions should link here and add its domain-specific guidance.
