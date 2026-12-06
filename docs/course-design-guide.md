@@ -57,6 +57,24 @@ configuration, scroll distance and backtracking, focus, and the proximity of
 the question, action and evidence. Fewer words or clicks alone do not establish
 a better learning experience.
 
+### Navigation and configuration impose a mental-model cost
+
+Every menu, dropdown, hidden section, alternate task selector and change of
+view requires the learner to build and maintain an additional mental model:
+what choices exist, what is hidden, where they are, what state is selected,
+how to reach the next action and how to return to the result. That effort
+competes with learning the subject. Assess the *reasoning and memory burden*,
+not merely the number of clicks or the visual compactness of a closed control.
+
+Keep the required path linear, visible and self-explanatory. Prefer direct
+selection of represented objects and a small number of visible meaningful
+actions when choosing is part of the concept. Do not introduce a dropdown,
+nested disclosure or alternate navigation scheme simply to organise a short
+sequence. Use a menu when the choice itself genuinely matters and a disclosure
+when its contents are independently optional, not essential instructions,
+controls or evidence. Give optional sections specific benefit-oriented labels
+and keep a single way to perform or recover an action.
+
 Treat optional content as part of the complexity budget. A disclosure is not a
 reason to keep a duplicate workflow, redundant summary or weak exercise. Ask
 whether the opened content teaches a distinct idea or provides a necessary
