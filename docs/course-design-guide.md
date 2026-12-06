@@ -177,6 +177,47 @@ diagram captions, notebook/export cells, feedback and error messages.
   If the condition is only hinted at, state it directly. Use the surrounding
   text and add only the missing detail.
 
+### Anchor code explanations to visible source
+
+**Explain an unfamiliar code construct where the relevant source is
+visible.** An unanchored code reference forces learners to remember an
+unseen or off-screen statement, find it elsewhere and mentally reconnect it
+to the explanation. This split attention adds effort unrelated to learning
+the subject, even for experienced programmers who are new to the API or
+domain.
+
+- Present the concept before its implementation when the concept needs a
+  mental model. Let a diagram and its explanation stand on their own using
+  the depicted components, relationships, operations and values.
+- Introduce unfamiliar syntax, API arguments, variables and implementation
+  details alongside the relevant visible source. Explain what the statement
+  does and how it implements the concept. Use the smallest sufficient
+  excerpt with its necessary context, or place the explanation beside the
+  actual editable source; avoid duplicating the whole program merely to
+  explain a few lines.
+- Keep the relevant code and its explanation visible together, including
+  on narrow and short viewports. Placing an explanation immediately before
+  a tall editor is not enough if the relevant lines are still off-screen.
+  Prefer a local excerpt or an appropriate source annotation to compulsory
+  navigation, stepping, or a second editor.
+- Distinguish explanations from experiment instructions. For an edit or
+  search task, identify the actual editable location and exact change near
+  the action; do not expect a learner to remember instructions from an
+  earlier section. Keep the full editable program and ensure any worked
+  excerpt is accurate and labelled as fixed if it does not track edits.
+
+**Example — host/device execution.** First explain that the host creates
+an array, a separate device copy is modified, and the result is copied back.
+Do not follow the architecture diagram with a list explaining unseen
+decorators, launch syntax and transfer API calls. Teach those constructs
+alongside their source, then ask the learner to run or edit the program.
+
+During review, flag references to code constructs that have not been
+introduced or are not visible when explained. Inspect actual reading order
+and scrolling at representative viewport sizes. Ask whether the learner can
+understand the concept and connect the implementation without having to
+hold off-screen code or instructions in memory.
+
 ## Concept diagrams
 
 Flag passages where the learner must build a mental picture from prose.
