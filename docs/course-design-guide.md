@@ -200,6 +200,37 @@ For each recommended visual:
 Do not add an overview that nearby material already teaches effectively.
 Never represent a calculated model as a recorded execution trace.
 
+### Make components and relationships visible
+
+**A diagram should expose relationships that are difficult to see in code
+or prose, not simply reproduce the code or prose in graphical form.** Its
+primary purpose is to help learners construct a mental model of the subject.
+
+- Make the significant components and their boundaries recognisable before
+  adding implementation details. Use layout, grouping and connections to
+  show how the parts relate: containment, ownership, dependencies, direction
+  of movement, or changes over time, as relevant to the learning question.
+- Use short labels, example values and code excerpts to annotate the
+  depicted relationships. Do not let code, long explanations or repeated
+  boxes dominate the visual hierarchy or obscure the components and their
+  connections. Keep the complete source available separately.
+- Distinguish a structural picture (what exists and how parts relate) from
+  a procedural sequence (what happens and when). If both matter, preserve
+  the structural relationships while showing the relevant progression;
+  a list of steps in boxes is not a substitute for an architecture diagram.
+- Review the rendered visual before reading its supporting explanation:
+  can a learner with the stated prerequisites identify the principal parts,
+  trace the important relationships and answer the learning question?
+  If the picture requires reading most of the code or mentally reconstructing
+  its structure, redesign it or use clearer prose instead.
+
+**Example — host/device execution.** Show the host and device as distinct
+parts, with their own memory, the execution location and the direction of
+data transfers. Annotate the connections with the relevant copy and launch
+operations and concrete values. A vertical sequence of code snippets and
+array values may show the order of operations but obscure the architecture
+and why modifying device memory leaves the original host array unchanged.
+
 ### Static first; contain every justified interactive visualisation
 
 **Rule out interactive visualisations when a static diagram or table
@@ -208,6 +239,14 @@ prerequisites. For example, experienced programmers do not need to step
 through a familiar loop to calculate a short sequence of indices. A fixed
 table of thread-to-index relationships can teach the concept without
 selection controls, highlighting states, or a navigation legend.
+
+Static is a preference conditional on learning effectiveness, not an end in
+itself. Compare the actual rendered alternatives: changing an interactive
+diagram into a static one is not a simplification if the structural
+relationships become harder to see, repeated states create clutter, or
+the learner must reconstruct the mental model from code and prose. Preserve
+the useful visual relationships and simplify the interaction when a static
+alternative cannot communicate them as clearly.
 
 An exception must justify the additional learner tax: name the relationship
 or reasoning process that the interaction teaches more effectively than a
@@ -240,7 +279,8 @@ together in mobile, tablet and desktop layouts (including short viewports
 and reflow/zoom). Exercise every meaningful state with touch and keyboard.
 Verify that surrounding lesson content and editable work remain unchanged
 and that focus and scroll stay local. If these conditions cannot be met,
-replace the interaction with a static worked example.
+redesign the interaction to satisfy them or find a static worked example that
+preserves the relevant components, relationships and learning outcome.
 
 For connector diagrams check actual rendered strokes/heads, intended endpoints
 or shared junctions, label and object clearance, crossings and clipping in all
