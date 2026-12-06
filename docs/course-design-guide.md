@@ -198,10 +198,49 @@ For each recommended visual:
    picture is illustrative, calculated or based on observed data.
 
 Do not add an overview that nearby material already teaches effectively.
-When a visual object can be explored, prefer direct selection over a
-parallel menu. Use a stepper only if progression itself teaches the concept;
-keep the view and local feedback stable. Never represent a calculated model
-as a recorded execution trace.
+Never represent a calculated model as a recorded execution trace.
+
+### Static first; contain every justified interactive visualisation
+
+**Rule out interactive visualisations when a static diagram or table
+communicates the same concept.** Apply this test using the learner's
+prerequisites. For example, experienced programmers do not need to step
+through a familiar loop to calculate a short sequence of indices. A fixed
+table of thread-to-index relationships can teach the concept without
+selection controls, highlighting states, or a navigation legend.
+
+An exception must justify the additional learner tax: name the relationship
+or reasoning process that the interaction teaches more effectively than a
+static example. Use direct selection only when exploration itself matters;
+use a stepper only when progression itself teaches the concept.
+
+**Every interactive visualisation must have a clear visual boundary
+surrounding all of its controls, changing content and feedback.**
+
+- Use one coherent containment box or equivalent unmistakable visual
+  boundary, not a series of separate panels that the learner must mentally
+  connect. Everything outside that boundary stays unchanged when the
+  learner explores the visualisation.
+- Keep the relevant control and its observable effect visible together,
+  including on narrow or short mobile viewports. A border around several
+  screens of content is not containment. Simplify the interaction if the
+  learner must scroll or hunt for what changed.
+- Never silently alter editable code, change the selected experiment, or
+  update results elsewhere as a side effect of exploring a visualisation.
+  Keep fixed worked examples visibly labelled and independent of later
+  source edits. Put evidence from the learner's actual run beside its
+  output, not in a model that changes silently higher up the page.
+- Keep the accessible labels, focus and local feedback within the same
+  meaningful interaction. Do not require interpreting a legend of UI
+  states when the relationship can be shown directly.
+
+For each exception, record its learning justification and the visual
+boundary, list the elements that can change, and inspect action and effect
+together in mobile, tablet and desktop layouts (including short viewports
+and reflow/zoom). Exercise every meaningful state with touch and keyboard.
+Verify that surrounding lesson content and editable work remain unchanged
+and that focus and scroll stay local. If these conditions cannot be met,
+replace the interaction with a static worked example.
 
 For connector diagrams check actual rendered strokes/heads, intended endpoints
 or shared junctions, label and object clearance, crossings and clipping in all
