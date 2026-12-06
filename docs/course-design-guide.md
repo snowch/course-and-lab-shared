@@ -35,6 +35,31 @@ technical detail or additional experiment, identify the learning question it
 answers, the prerequisites needed to interpret it, and the decision or action
 it enables.
 
+**Learner readiness is a presentation requirement, not an assumption.**
+Judge each explanation against the stated prerequisites and what the learner
+has encountered so far, not what an expert author knows. Apply this rule to
+shared component copy, labels, tooltips, feedback, error messages and opened
+disclosures as well as the main lesson text.
+
+- Ask: can the learner interpret this information now, and does it help them
+  predict, act, observe or explain the current activity? If it is essential
+  but unfamiliar, teach the smallest necessary prerequisite before asking
+  them to use it.
+- If the information is not needed yet, defer it to the point where it
+  becomes meaningful. Collapsing it behind a disclosure does not make it
+  suitable for a beginner. Offer a clearly labelled reference for experienced
+  readers when it has independent value, without making it required reading.
+- Preserve complete editable examples and inspectable support code. If a
+  runnable example includes untaught constructs, identify the part the
+  learner needs to understand or change now and what they are not expected
+  to understand yet. Do not replace real behaviour with unexplained magic.
+- Keep necessary limitations, correctness and recovery information visible
+  in terms the learner can understand. For example, an introductory
+  hardware lab can explain that building creates a file, loading it runs the
+  board, and the expected output is a message or named result. Defer
+  startup code, target-specific syntax and calling conventions until those
+  mechanisms are taught.
+
 - Keep routine experiment feedback focused on the learner's prediction, the
   actual result, meaningful differences and their interpretation. For example,
   when teaching how work is assigned to array elements, identify an unwritten
@@ -51,9 +76,8 @@ it enables.
   execution traces in a debugging lesson, and timing and utilisation in a
   performance lesson. The exact placement depends on the course's objectives
   and prerequisite sequence.
-- Do not use an expandable section to compensate for poor curriculum
-  sequencing. An independently optional activity should still reinforce the
-  current objective or provide a necessary capability. Preserve advanced
+- An independently optional activity should still reinforce the current
+  objective or provide a necessary capability. Preserve advanced
   investigation in its appropriate destination without sending beginners
   away from the required learning path.
 - Keep limitations necessary to interpret the evidence visible where that
