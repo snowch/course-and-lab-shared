@@ -26,6 +26,50 @@ understanding the subject, not operating the application.
 - Keep required explanations and actions visible. Reinforce the essential
   concept at the end; do not reteach it with duplicate prose or diagrams.
 
+### Teach specialist concepts and tools at the point of need
+
+**Expose information, controls and measurements only when they serve the
+current learning objective.** A tool's ability to produce information does
+not establish its educational value. Before including a diagnostic, metric,
+technical detail or additional experiment, identify the learning question it
+answers, the prerequisites needed to interpret it, and the decision or action
+it enables.
+
+- Keep routine experiment feedback focused on the learner's prediction, the
+  actual result, meaningful differences and their interpretation. For example,
+  when teaching how work is assigned to array elements, identify an unwritten
+  element and its expected and observed values rather than listing execution
+  metadata. Avoid repeating instructions to run or inspect results when the
+  primary action already makes that clear.
+- Distinguish evidence needed to learn the current concept from information
+  useful to diagnose, optimise or investigate the implementation. Do not
+  introduce execution traces, compiler internals, resource statistics, timing
+  measurements or profiler output merely because the platform exposes them.
+- Move specialist teaching and its tools to the lesson or chapter where they
+  become relevant: for example, compiler stages and first-run behaviour in a
+  compilation lesson, resource allocation and transfers in a memory lesson,
+  execution traces in a debugging lesson, and timing and utilisation in a
+  performance lesson. The exact placement depends on the course's objectives
+  and prerequisite sequence.
+- Do not use an expandable section to compensate for poor curriculum
+  sequencing. An independently optional activity should still reinforce the
+  current objective or provide a necessary capability. Preserve advanced
+  investigation in its appropriate destination without sending beginners
+  away from the required learning path.
+- Keep limitations necessary to interpret the evidence visible where that
+  evidence is used. For instance, functional execution or browser elapsed time
+  does not demonstrate physical hardware scheduling or performance. Relocate
+  unnecessary measurements together with their associated definitions and
+  caveats; do not retain misleading claims or remove actionable errors,
+  correctness feedback or recovery controls.
+
+For each relocation, record the original item, the reason it distracts from
+the current objective, its destination and the teaching or capability
+preserved there. Verify that the original lesson remains independently
+completable and that the destination teaches the material with the necessary
+context and evidence. If no destination exists, identify the curriculum gap
+rather than silently discarding the content.
+
 ## Simplification audit
 
 A review must investigate simpler alternatives, not just polish existing
@@ -41,7 +85,7 @@ disclosure, ask:
 3. What simpler arrangement would deliver the same value without forcing
    additional navigation, memory or configuration work?
 
-Classify each item as **keep, simplify, combine, make optional, or remove**.
+Classify each item as **keep, simplify, combine, make optional, relocate, or remove**.
 Avoid competing workflows for the same purpose; use one identifiable action
 or entry point where possible. Do not create a second workflow just to
 replace an awkward control. Preserve necessary concepts, limitations,
