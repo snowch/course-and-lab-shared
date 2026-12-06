@@ -119,6 +119,23 @@ when its contents are independently optional, not essential instructions,
 controls or evidence. Give optional sections specific benefit-oriented labels
 and keep a single way to perform or recover an action.
 
+**Avoid learner tax: do not turn instructions into interactive controls
+unless the interaction itself adds learning value or provides an essential
+capability.** A short sequence of actions belongs in a visible numbered list;
+use bullets for independent suggestions. For example, if learners only need
+to run a starter, edit one value and run again, list those steps beside the
+existing editor and Run control. Do not make them open a section, select an
+instruction from a dropdown and press an extra button to reach the same
+editable code.
+
+For every proposed instructional control, ask whether replacing it with a
+sentence or a short list would preserve the learning outcome and necessary
+functionality. Prefer the simpler alternative when it does. Keep controls
+when they enable meaningful exploration, execute an action the learner needs,
+provide accessible operation, or protect and recover learner work. Measure
+learner tax across the full journey, including choices, navigation, waiting,
+remembering state and returning to evidence.
+
 Treat optional content as part of the complexity budget. A disclosure is not a
 reason to keep a duplicate workflow, redundant summary or weak exercise. Ask
 whether the opened content teaches a distinct idea or provides a necessary
