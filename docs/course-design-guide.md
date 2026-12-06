@@ -247,6 +247,45 @@ and selected states; group related content instead of adding decorative
 cards or borders. Avoid persistent status and controls unrelated to the
 task. Use accurate, discoverable action labels and sensible touch targets.
 
+### Reserve prime page space for learning
+
+**Prime page space should be reserved for learning.** Give the greatest visual
+prominence and the most convenient positions in the reading path to the
+current learning question, relevant explanation, experiment, necessary
+action and evidence. Treat space between these elements and the space around
+the primary action as especially valuable: secondary functionality must not
+separate a prediction from the action or the action from its result.
+
+- Evaluate the purpose of every prominent button, banner, status and panel.
+  Routine application administration (saving, exporting, history, backup and
+  configuration) is useful functionality, not normally a learning activity.
+  Put it in a clearly named secondary location, with a quiet indication when
+  that information is relevant. Put optional resources and exports with their
+  related material, rather than competing with the primary learning action.
+- Keep one discoverable entry point and preserve accessible operation and
+  recovery. Moving a control must not make necessary capabilities
+  unavailable or create an additional required navigation step.
+- Interrupt the learning path only when an issue genuinely requires the
+  learner's attention, for example an unsuccessful save, conflicting current
+  work, or a blocked experiment. Explain the specific problem and provide
+  the action needed to resolve it, without automatically replacing learner
+  work. Return to the quiet state when the issue is resolved; avoid
+  unnecessary scrolling, focus changes or expansion of unrelated panels.
+
+**Example — an interactive programming lesson.** Keep Run and the program
+output close to the learner's prediction. When work has saved successfully,
+show a small save indication near the editor; keep backup export and review
+of already-preserved recovery copies in Editor tools. Put the optional
+notebook download with lesson-end resources. If a save fails or the open
+program differs from a newer saved version, surface that actionable warning
+and its retry/export/review controls near the work at risk. Do not show both
+the full recovery panel and a second recovery button in the learning path.
+
+Review both a fresh page and a page with existing work and recovery history.
+Verify the ordinary, expanded, urgent and resolved states, including that
+the primary action remains clear, the exact work is recoverable, and
+secondary tools do not reappear prominently after a successful save.
+
 Make layouts responsive to available space rather than device names. Inspect
 phone, tablet and desktop widths (for web, 320, 390, 820 and 1440 CSS px are
 useful reference points), relevant themes, and reflow/zoom. No page-wide
