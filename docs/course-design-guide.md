@@ -416,6 +416,25 @@ alternatives and accessible ways to explore meaningful relationships.
   prerequisites, what is actually measured and what remains unverified.
   Do not make them required to complete an otherwise self-contained lesson.
 
+## Execution backend portability
+
+Changing the execution backend should not require changing the learner’s
+program. Teach the real programming language, public APIs and normal execution
+workflow (for example, editing Python and running the same source from a
+terminal). Implement supported simulation or emulation behind those APIs;
+configure the execution environment separately from the program. Do not
+introduce simulator-only imports, flags, code branches or required controls
+merely to make an example run.
+
+Make the active backend and its limitations visible where results appear.
+Distinguish functional results, model estimates and physical measurements.
+An API-compatible simulation is not proof of hardware behavior or timing;
+state unsupported APIs or unverified native execution rather than claiming
+equivalence. Verify that exported source is identical to the edited program
+and that the same supported API calls work across the intended backends.
+Optional environment choices are justified only when comparing environments
+teaches the current concept; they must not replace the normal Run action.
+
 ## Layout and accessibility
 
 Use a consistent, calm reading order: location, learning question, worked
