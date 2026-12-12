@@ -136,6 +136,29 @@ idea allows, so that the learner spends their effort on that one idea.
   legitimately need more room, and padding or cutting text to reach a
   number does not lower the tax.
 
+**Example — the opening lessons of CUDA Python Lab.** Its
+[first four lessons](https://github.com/snowch/cuda-python-lab/blob/main/src/course.mjs)
+each add one idea to the same small program:
+
+1. *Write your first GPU value*: one thread writes one value, and the CPU
+   copies it back.
+2. *What happens at the first launch?*: the same kernel is reused. The
+   lesson looks only at what happens the first time it runs.
+3. *One thread, one element*: several threads each own one array index.
+   Threads past the end of the array do nothing.
+4. *Grid-stride loops*: one loop lets a single launch cover any array
+   length.
+
+Each lesson opens from the gap the previous one left. For example, the
+grid-stride lesson begins with the element the previous lesson left
+unwritten. It also says that later lessons return to the simpler
+one-element form "so each new idea stands alone". Terms arrive with the
+task that needs them: blocks when a thread must locate its element, and
+warps only in later lessons that compare memory accesses. Each lesson's
+required path is one predict, run, change and explain loop with about
+three short exercise steps. The lesson text runs about 150–320 words, not
+counting code. These figures describe one course, not a target for others.
+
 Lowering the tax must not cost accuracy, the complete runnable program,
 necessary caveats, accessibility or recovery. When you split a lesson,
 apply the preservation map in the simplification audit below. Check that
