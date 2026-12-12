@@ -4,7 +4,7 @@ Shared teaching, content-quality and interaction design standards for the
 courses and interactive labs.
 
 - [Shared course and lab quality guide](docs/course-design-guide.md): learning
-  sequence, precise wording, concept diagrams, simplification without loss,
+  sequence, low learner tax (one idea per lesson), precise wording, concept diagrams, simplification without loss,
   interactive experiments, accessibility and verification.
 
 Course-specific implementation and audit evidence stays in the respective
