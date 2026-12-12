@@ -94,6 +94,76 @@ completable and that the destination teaches the material with the necessary
 context and evidence. If no destination exists, identify the curriculum gap
 rather than silently discarding the content.
 
+### Keep the learner tax of each lesson low
+
+**Learner tax** is everything a lesson asks the learner to hold in mind
+or do that is not the idea being taught. That includes new terms they
+must keep in memory, setup to follow, a second concept competing for
+attention, extra cases to work through and long passages to read before
+the first action. Every lesson charges some tax. Keep it as low as the
+idea allows, so that the learner spends their effort on that one idea.
+
+- **One idea per lesson.** State the lesson's objective in one sentence
+  without "and". If the sentence needs "and" to join two ideas that the
+  learner could understand separately, split the lesson. Do not split an
+  idea whose parts only make sense together.
+- **Begin from the gap the previous lesson left.** Open by naming the
+  limitation or question the learner has just met, then introduce the one
+  new idea that resolves it. For example: "The previous lesson left
+  `out[2]` unwritten when the launch ran out of threads. A loop removes
+  that limit." Use the next lesson for the next gap.
+- **Bring in vocabulary when the current task needs it.** Define a term in
+  the lesson whose experiment needs it, not earlier in case it is useful
+  later. For example, introduce blocks when a thread has to locate its
+  element, and warps only when the learner compares groups of memory
+  accesses.
+- **One core loop.** The required path should be one cycle of predict,
+  run, change and explain on one prepared example, usually with a
+  handful of short exercise steps. Make further cases, variations and
+  diagnostics optional, or move them to the lesson they serve.
+- **Short reading before the first action.** Learners should reach the
+  runnable example after a few short paragraphs. Explain each part of the
+  code next to the part it describes. Do not front-load background the
+  learner cannot use until later.
+- **Keep the simple form once a later idea generalises it.** When a lesson
+  introduces a more general technique, later lessons may return to the
+  simpler form so that each new idea stands alone. Say so explicitly, so
+  the learner knows the general technique has not been abandoned.
+- **Review lessons that are much longer than their neighbours.** If a
+  lesson is much longer, has more steps, or introduces more new terms than
+  the lessons around it, review it for a second idea to split out. This is
+  a review prompt, not a fixed word or step limit. Some ideas
+  legitimately need more room, and padding or cutting text to reach a
+  number does not lower the tax.
+
+**Example — the opening lessons of CUDA Python Lab.** Its
+[first four lessons](https://github.com/snowch/cuda-python-lab/blob/main/src/course.mjs)
+each add one idea to the same small program:
+
+1. *Write your first GPU value*: one thread writes one value, and the CPU
+   copies it back.
+2. *What happens at the first launch?*: the same kernel is reused. The
+   lesson looks only at what happens the first time it runs.
+3. *One thread, one element*: several threads each own one array index.
+   Threads past the end of the array do nothing.
+4. *Grid-stride loops*: one loop lets a single launch cover any array
+   length.
+
+Each lesson opens from the gap the previous one left. For example, the
+grid-stride lesson begins with the element the previous lesson left
+unwritten. It also says that later lessons return to the simpler
+one-element form "so each new idea stands alone". Terms arrive with the
+task that needs them: blocks when a thread must locate its element, and
+warps only in later lessons that compare memory accesses. Each lesson's
+required path is one predict, run, change and explain loop with about
+three short exercise steps. The lesson text runs about 150–320 words, not
+counting code. These figures describe one course, not a target for others.
+
+Lowering the tax must not cost accuracy, the complete runnable program,
+necessary caveats, accessibility or recovery. When you split a lesson,
+apply the preservation map in the simplification audit below. Check that
+each resulting lesson can be completed on its own in prerequisite order.
+
 ## Simplification audit
 
 A review must investigate simpler alternatives, not just polish existing
